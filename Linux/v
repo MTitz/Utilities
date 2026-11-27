@@ -79,7 +79,8 @@ displayRules = {
     "js"      : "*source",              # JavaScript
     "json"    : "jq .[]",
     "kra"     : "krita",
-    "m4v"     : "*video",
+    "m4a"     : "*audio",               # Apple iTunes Audio
+    "m4v"     : "*video",               # Apple iTunes Video
     "mixal"   : "*source",              # MIX assembly language (see TAOCP)
     "mov"     : "*video",
     "mp3"     : "*audio",
